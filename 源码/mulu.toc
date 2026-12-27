@@ -1,0 +1,46 @@
+\par \hspace {2em}\fontsize {27.2pt}{14.4mm}\selectfont 卷一
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 贊學　　　　　　　　　　　　\hspace {1em}五
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 務本　　　　　　　　　　　　\hspace {1em}八
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 遏利　　　　　　　　　　　　\hspace {1em}十
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 論榮　　　　　　　　　　　　\hspace {1em}十三
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 賢難　　　　　　　　　　　　\hspace {1em}十五
+\par \hspace {2em}\fontsize {27.2pt}{14.4mm}\selectfont 卷二
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 明闇　　　　　　　　　　　　\hspace {1em}二十
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 考績　　　　　　　　　　　　\hspace {1em}二十二
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 思賢　　　　　　　　　　　　\hspace {1em}二十四
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 本政　　　　　　　　　　　　\hspace {1em}二十七
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 潛嘆　　　　　　　　　　　　\hspace {1em}三十
+\par \hspace {2em}\fontsize {27.2pt}{14.4mm}\selectfont 卷三
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 忠貴　　　　　　　　　　　　\hspace {1em}三十四
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 浮侈　　　　　　　　　　　　\hspace {1em}三十七
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 慎微　　　　　　　　　　　　\hspace {1em}四十一
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 實貢　　　　　　　　　　　　\hspace {1em}四十三
+\par \hspace {2em}\fontsize {27.2pt}{14.4mm}\selectfont 卷四
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 班祿　　　　　　　　　　　　\hspace {1em}四十六
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 述赦　　　　　　　　　　　　\hspace {1em}四十九
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 三式　　　　　　　　　　　　\hspace {1em}五十四
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 愛日　　　　　　　　　　　　\hspace {1em}五十八
+\par \hspace {2em}\fontsize {27.2pt}{14.4mm}\selectfont 卷五
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 斷訟　　　　　　　　　　　　\hspace {1em}六十二
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 衰制　　　　　　　　　　　　\hspace {1em}六十五
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 勸將　　　　　　　　　　　　\hspace {1em}六十七
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 救邊　　　　　　　　　　　　\hspace {1em}七十
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 邊議　　　　　　　　　　　　\hspace {1em}七十三
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 實邊　　　　　　　　　　　　\hspace {1em}七十六
+\par \hspace {2em}\fontsize {27.2pt}{14.4mm}\selectfont 卷六
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 卜列　　　　　　　　　　　　\hspace {1em}七十九
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 巫列　　　　　　　　　　　　\hspace {1em}八十一
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 相列　　　　　　　　　　　　\hspace {1em}八十三
+\par \hspace {2em}\fontsize {27.2pt}{14.4mm}\selectfont 卷七
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 夢列　　　　　　　　　　　　\hspace {1em}八十六
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 釋難　　　　　　　　　　　　\hspace {1em}八十九
+\par \hspace {2em}\fontsize {27.2pt}{14.4mm}\selectfont 卷八
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 交際　　　　　　　　　　　　\hspace {1em}九十二
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 明忠　　　　　　　　　　　　\hspace {1em}九十八
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 本訓　　　　　　　　　　　　\hspace {1em}一百零一
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 德化　　　　　　　　　　　　\hspace {1em}一百零二
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 五德志　　　　　　　　　　　\hspace {1em}一百零五
+\par \hspace {2em}\fontsize {27.2pt}{14.4mm}\selectfont 卷九
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 志氏姓　　　　　　　　　　　\hspace {1em}一百一十一
+\par \hspace {2em}\fontsize {27.2pt}{14.4mm}\selectfont 卷十
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 敘錄　　　　　　　　　　　　\hspace {1em}一百二十五
